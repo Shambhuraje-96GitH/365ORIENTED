@@ -1,7 +1,7 @@
 
 # Day 44 - Bidirectional Recurrent Neural Network (BiRNN)
 
-## Objective
+## Objective:
 To understand and implement a Bidirectional RNN
 for electricity consumption forecasting.
 
