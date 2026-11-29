@@ -1,5 +1,5 @@
 
-# Day 46 - Transformer Architecture
+# Day 46 : Transformer Architecture
 
 ## Objective
 Understand and implement Transformer Architecture using PyTorch.
