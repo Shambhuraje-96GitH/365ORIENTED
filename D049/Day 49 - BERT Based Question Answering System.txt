@@ -1,0 +1,54 @@
+
+# Day 49: BERT-Based Question Answering System
+
+## Objective
+To develop an NLP-based Question Answering System
+using a pretrained BERT model.
+
+## Concepts Covered
+- Natural Language Processing
+- Transformer Architecture
+- BERT
+- Extractive Question Answering
+- Hugging Face Transformers
+
+## Technologies Used
+- Python
+- PyTorch
+- Hugging Face Transformers
+- DistilBERT
+
+## Working
+1. Load a pretrained Question Answering model.
+2. Provide a paragraph as context.
+3. Enter a question related to the context.
+4. The model understands the question and context.
+5. Extract the most relevant answer.
+6. Display the answer and confidence score.
+
+## Installation
+
+pip install torch transformers
+
+## Execution
+
+python bert_question_answering.py
+
+## Expected Output
+
+Question: What is BERT?
+
+Answer: A transformer-based model developed by Google.
+
+Confidence Score: Model-dependent
+
+## Applications
+- AI Chatbots
+- Virtual Assistants
+- Document Question Answering
+- Customer Support Systems
+- Educational Applications
+
+## Conclusion
+Successfully implemented a BERT-based Question
+Answering System using Hugging Face Transformers.
