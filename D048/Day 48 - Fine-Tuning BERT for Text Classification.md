@@ -1,7 +1,7 @@
 
 # Day 48 - Fine-Tuning BERT for Text Classification
 
-## Objective
+## Objective :
 Learn how to fine-tune a pre-trained BERT model
 for sentiment classification.
 
