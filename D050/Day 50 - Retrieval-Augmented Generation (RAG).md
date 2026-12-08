@@ -1,7 +1,7 @@
 
 # Day 50 - Retrieval-Augmented Generation (RAG)
 
-## Objective
+## Objective :
 To develop a simple Retrieval-Augmented Generation system
 that retrieves relevant information and answers user questions.
 
