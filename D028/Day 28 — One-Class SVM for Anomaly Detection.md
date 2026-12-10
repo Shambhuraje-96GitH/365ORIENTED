@@ -1,5 +1,6 @@
 Day 28 — One-Class SVM for Anomaly Detection
-Objective
+
+## Objective
 Learn how to use One-Class Support Vector Machine (One-Class SVM) to identify unusual observations when training data is expected to contain normal examples and anomaly labels are not available during training.
 Why this task matters
 Anomaly detection is useful for finding unusual transactions, sensor readings, machine behaviour, network activity, or energy-usage patterns. One-Class SVM learns a boundary around normal observations and flags points outside that boundary as potential anomalies.
